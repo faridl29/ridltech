@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Beatline by Ridltech</title>
+  <meta name="description" content="Privacy Policy for Beatline (com.ridltech.beatline), a 100% offline mechanical watch timegrapher and magnetism check tool by Ridltech Inovasi Digital." />
+  <link rel="canonical" href="https://ridltech.my.id/beatline/privacy/" />
+  <style>
+    :root {
+      --bg: #F3F1EC;
+      --surface: #FFFFFF;
+      --ink: #101113;
+      --muted: #5C626E;
+      --border: rgba(16, 17, 19, 0.10);
+      --accent: #E84A27;
+      --callout-bg: rgba(232, 74, 39, 0.07);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101113;
+        --surface: #17191D;
+        --ink: #F3F1EC;
+        --muted: #9BA1AD;
+        --border: rgba(243, 241, 236, 0.10);
+        --accent: #F2542D;
+        --callout-bg: rgba(242, 84, 45, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 40px 20px 72px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--ink);
+      text-decoration: none;
+      margin-bottom: 24px;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 28px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 28px 0 10px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    .callout {
+      border-left: 3px solid var(--accent);
+      background: var(--callout-bg);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 20px 0;
+      font-size: 14.5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+    }
+    a { color: var(--accent); }
+    footer {
+      max-width: 720px;
+      margin: 20px auto 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="https://ridltech.my.id/"><span class="dot"></span> Beatline · Ridltech</a>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 31, 2026 · App ID: <code>com.ridltech.beatline</code></p>
+
+    <div class="callout">
+      <strong>Summary:</strong> Beatline is <strong>100% offline</strong> with <strong>no servers, no user accounts, no ads, and no analytics tracking</strong>. Microphone audio is processed in real time in RAM and immediately discarded.
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>Ridltech Inovasi Digital does not collect, sell, rent, record, or transmit your personal information, microphone audio, watch profiles, photos, or timing logs to any external server controlled by us.</p>
+
+    <h2>2. On-Device Data &amp; Storage</h2>
+    <p>All watch profiles, timing readings, calibration settings, and app preferences are stored strictly inside local storage on your device (Hive). You can export your logs as JSON (Pro feature) or permanently erase all stored data at any time via <strong>Settings → Clear All Data</strong>, or by uninstalling the app.</p>
+
+    <h2>3. Device Permissions &amp; Sensors</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Permission / Sensor</th>
+          <th>Purpose</th>
+          <th>Data Handling</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Microphone</strong> (<code>RECORD_AUDIO</code>)</td>
+          <td>Listens to mechanical watch ticks to estimate beat rate (BPH), daily rate (s/d), beat error (ms), and amplitude.</td>
+          <td>Processed strictly in real time in RAM and immediately discarded. Never recorded to disk or uploaded.</td>
+        </tr>
+        <tr>
+          <td><strong>Magnetometer Sensor</strong></td>
+          <td>Measures ambient magnetic flux (µT) and relative delta (ΔµT) during Magnetism Check.</td>
+          <td>Read locally in real time only while the Magnetism tab is open. Never stored or transmitted.</td>
+        </tr>
+        <tr>
+          <td><strong>Photos / Media</strong> (Optional)</td>
+          <td>Lets you attach a watch photo from your gallery to a local Collection entry.</td>
+          <td>Referenced locally on your device only.</td>
+        </tr>
+        <tr>
+          <td><strong>Vibration</strong> (<code>VIBRATE</code>)</td>
+          <td>Subtle haptic feedback during controls and guided 6-position checks.</td>
+          <td>No data collected.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. In-App Purchases</h2>
+    <p>The optional one-time upgrade (<strong>Beatline Pro</strong>, product ID <code>beatline_pro_lifetime</code>) is processed directly by Google Play Billing (Android) or the Apple App Store (iOS). Ridltech Inovasi Digital never receives or stores your payment card details or billing address. Please refer to Google’s and Apple’s respective privacy policies for payment processing details.</p>
+
+    <h2>5. Children’s Privacy</h2>
+    <p>Beatline is a general horology utility app and does not knowingly collect personal data from children under 13 (or the applicable minimum age in your jurisdiction).</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>If we update this Privacy Policy, the revised version and effective date will be posted at this URL.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:m.faridl441@gmail.com">m.faridl441@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <span>© 2026 Ridltech Inovasi Digital</span>
+    <span><a href="https://ridltech.my.id/beatline/terms/">Terms of Use</a> · <a href="https://ridltech.my.id/">ridltech.my.id</a></span>
+  </footer>
+</body>
+</html>
