@@ -1,0 +1,32 @@
+# SunSift
+
+> Offline-first Android 2D/3D shadow map, floor-level sunlight occlusion checker, custom 3D building simulator, and live AR sun path app for apartments, houses, balconies, and gardens.
+
+## Key Facts
+- Package ID: `com.ridltech.sunsift`
+- Publisher: RidlTech (`https://ridltech.my.id/`)
+- Platform: Android (Google Play)
+- Version: 1.2.1
+- Google Play: https://play.google.com/store/apps/details?id=com.ridltech.sunsift
+- Privacy: Offline-first calculations, no account/login, no ads, no third-party tracking SDKs.
+- Supported languages (7): English (`en`), Indonesian (`id`), German (`de`), Dutch (`nl`), Japanese (`ja`), French (`fr`), Spanish (`es`).
+
+## Pricing
+- Free tier: 2D/3D shadow map, today's sun path & verdict, AR preview, 1 saved property, 1 custom 3D building obstacle.
+- SunSift Pro Lifetime: $14.99 USD one-time purchase (no recurring subscription).
+- SunSift Pro Annual: $7.99 USD / year (optional auto-renewing subscription).
+- Local currency and taxes are handled by Google Play.
+
+## Pages
+- [Landing Page](https://ridltech.my.id/sunsift/): Overview, features, pricing, and FAQ.
+- [Comparison Guide](https://ridltech.my.id/sunsift/compare/): Honest comparison of SunSift vs ShadeMap, Sun Surveyor, and Sun Seeker, including when competitors are a better fit.
+- [Winter Sun Guide](https://ridltech.my.id/sunsift/guides/check-winter-sun-before-renting/): 5-step checklist to check winter sunlight before signing a lease.
+- [Custom Building Shadow Guide](https://ridltech.my.id/sunsift/guides/simulate-new-building-shadow/): How to simulate shadows from a missing or planned neighboring building offline.
+- [Privacy Policy](https://ridltech.my.id/sunsift/privacy/)
+- [Terms of Use](https://ridltech.my.id/sunsift/terms/)
+
+## Ideal For
+- Renters checking winter sunlight and balcony shade before signing a lease
+- Homebuyers comparing east-, south-, west-, or north-facing homes
+- Gardeners checking direct sun hours for yards and patios
+- Anyone simulating shadows from planned construction next door without paying $70-$90/year subscriptions
