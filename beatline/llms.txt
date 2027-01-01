@@ -1,0 +1,30 @@
+# Beatline
+
+> 100% offline Android mechanical watch timegrapher, magnetism check, 71-caliber lift-angle database, and 6-position accuracy log.
+
+## Key Facts
+- Package ID: `com.ridltech.beatline`
+- Publisher: RidlTech (`https://ridltech.my.id/`)
+- Platform: Android (Google Play)
+- Version: 1.0.1
+- Google Play: https://play.google.com/store/apps/details?id=com.ridltech.beatline
+- Privacy: 100% offline. Microphone audio is processed ephemerally in RAM and immediately discarded. No accounts, no ads, no tracking SDKs, no cloud uploads.
+- Supported languages (5): English (`en`), Indonesian (`id`), Japanese (`ja`), German (`de`), Spanish (`es`).
+
+## Pricing
+- Free forever ($0): Live acoustic timegrapher (18,000–36,000 BPH, daily rate s/d, beat error ms, amplitude estimate °, dual running trace + waveform), built-in Magnetism Check (µT / ΔµT), 71-caliber lift-angle database with manual override, and up to 2 saved watch profiles + 1-Position Timing Card (4:5 PNG).
+- Beatline Pro Lifetime ($9.99 USD one-time purchase, no subscription): Unlimited watch profiles, Guided 6-Position Test workflow (DU, DD, CU, CD, CL, CR), 6-Position Timing Certificate (4:5 PNG, Paper & Graphite themes), historical drift charts per watch, and complete JSON backup export.
+- Local currency and taxes are handled by Google Play.
+
+## Pages
+- [Landing Page](https://ridltech.my.id/beatline/): Overview, features, pricing, and privacy summary.
+- [Comparison Guide](https://ridltech.my.id/beatline/compare/): Honest comparison of Beatline vs Weishi 1000/1900 hardware timegraphers and typical ad-supported phone apps, including when dedicated hardware is still better.
+- [71-Caliber Lift Angle & BPH Database](https://ridltech.my.id/beatline/lift-angles/): Searchable reference table of BPH and lift angles for Seiko/TMI (NH34/35/36/38, 4R, 6R, 7S, GS 9S), ETA/Unitas, Powermatic 80, Sellita, Miyota, Rolex, Tudor, Omega Co-Axial, Orient, PT5000, ST2130, ST1901, DG2813, Vostok, and more.
+- [Privacy Policy](https://ridltech.my.id/beatline/privacy/)
+- [Terms of Use](https://ridltech.my.id/beatline/terms/)
+
+## Ideal For
+- Mechanical and automatic watch collectors checking accuracy without buying a $150–$300 hardware timegrapher
+- Seiko/NH35 modders checking daily rate, beat error, and lift angles while regulating movements
+- Buyers checking whether a pre-owned mechanical watch is running healthy or magnetized
+- Anyone who prefers offline, ad-free, one-time-purchase utility tools over recurring subscriptions

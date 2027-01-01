@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beatline — Offline Mechanical Watch Timegrapher &amp; Magnetism Check</title>
+  <meta name="description" content="Measure mechanical and automatic watch accuracy in 15 seconds — no external hardware, no ads, no subscriptions, 100% offline. Built-in magnetism check, 71-caliber lift-angle database, and 6-position accuracy log." />
+  <link rel="canonical" href="https://ridltech.my.id/beatline/" />
+  <meta property="og:title" content="Beatline — Offline Mechanical Watch Timegrapher" />
+  <meta property="og:description" content="Rate, beat error, amplitude, magnetism check &amp; 71 calibers. 100% offline, zero ads, no subscriptions." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Beatline: Watch Timegrapher",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      { "@type": "Offer", "price": "9.99", "priceCurrency": "USD", "name": "Beatline Pro (Lifetime)" }
+    ],
+    "url": "https://ridltech.my.id/beatline/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.ridltech.beatline",
+    "publisher": { "@type": "Organization", "name": "RidlTech", "url": "https://ridltech.my.id/" }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #101113;
+      --surface: #181a1e;
+      --border: #2a2d34;
+      --text: #f3f1ec;
+      --muted: #a6aab3;
+      --accent: #f2542d;
+      --green: #38c172;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 72px;
+      background: var(--bg);
+      color: var(--text);
+      font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main { max-width: 820px; margin: 0 auto; }
+    .nav { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 28px; font-size: 13px; }
+    .nav a { text-decoration: none; color: var(--muted); }
+    .nav a:hover, .nav a.active { color: var(--text); }
+    .eyebrow {
+      font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 38px; line-height: 1.1; margin: 0 0 14px; letter-spacing: -0.025em; }
+    .lead { font-size: 17px; color: #d0d3da; max-width: 680px; margin: 0 0 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
+    .cta {
+      display: inline-block;
+      padding: 12px 20px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .cta-ghost {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 14px;
+      background: var(--surface);
+    }
+    h2 { font-size: 20px; margin: 32px 0 12px; letter-spacing: -0.01em; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 15px; }
+    .card p { margin: 0; font-size: 13.5px; color: #c7cad2; }
+    .badge {
+      display: inline-block;
+      font: 600 10px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 8px;
+    }
+    .badge-pro { color: var(--accent); }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="nav">
+      <a href="https://ridltech.my.id/beatline/" class="active">Beatline</a>
+      <a href="https://ridltech.my.id/beatline/compare/">vs Weishi</a>
+      <a href="https://ridltech.my.id/beatline/lift-angles/">71-Caliber DB</a>
+      <a href="https://ridltech.my.id/beatline/privacy/">Privacy</a>
+      <a href="https://ridltech.my.id/beatline/terms/">Terms</a>
+    </nav>
+
+    <div class="eyebrow">Offline Bench Instrument · Android</div>
+    <h1>Beatline</h1>
+    <p class="lead">Measure mechanical and automatic watch accuracy in 15 seconds — daily rate, beat error, amplitude estimate, and magnetism check — 100% offline, with zero hardware, zero ads, and zero subscriptions.</p>
+
+    <div class="actions">
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.ridltech.beatline">Get it on Google Play</a>
+      <a class="cta-ghost" href="https://ridltech.my.id/beatline/lift-angles/">Browse 71 Lift Angles →</a>
+      <a class="cta-ghost" href="https://ridltech.my.id/beatline/compare/">Beatline vs Weishi</a>
+    </div>
+
+    <h2>Free Forever vs Beatline Pro</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="badge">Free Forever · $0</div>
+        <h3>Core Bench Instruments</h3>
+        <p>Live Timegrapher (18,000–36,000 BPH), dual running trace &amp; waveform envelope, built-in Magnetism Check (µT / ΔµT), 71-caliber lift-angle database, and up to 2 watch profiles + 1-Position Timing Card.</p>
+      </div>
+      <div class="card">
+        <div class="badge badge-pro">Pay Once · $9.99 USD</div>
+        <h3>Beatline Pro (Lifetime)</h3>
+        <p>Unlimited watch profiles, Guided 6-Position Test workflow (DU, DD, CU, CD, CL, CR), 6-Position Timing Certificate (4:5 PNG, Paper &amp; Graphite themes), historical drift charts, and full JSON backup export.</p>
+      </div>
+    </div>
+
+    <h2>Privacy by Design</h2>
+    <div class="card">
+      <p>100% offline — no accounts, no ads, no analytics SDKs, and no cloud uploads. Microphone audio is processed ephemerally in RAM and immediately discarded. Available in English, Indonesian, Japanese, German, and Spanish.</p>
+    </div>
+
+    <footer>
+      Beatline by <a href="https://ridltech.my.id/">RidlTech</a> · Package: <code>com.ridltech.beatline</code> · Support: <a href="mailto:m.faridl441@gmail.com">m.faridl441@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
